@@ -9,7 +9,7 @@ author: "Robert Killen"
   <img src="/english-edge/assets/logo.png" alt="English Edge" width="130" />
 </p>
 
-# Pronouncing -ed Endings in English
+# 01. Pronouncing -ed Endings in English
 ### Mastering /ɪd/, /t/, and /d/ for Regular Past Tense and Past Participle Verbs
 
 > **The Core Idea:** Although regular past-tense and past-participle verbs are always spelled with **`-ed`**, the ending is pronounced three different ways—**`/ɪd/`**, **`/t/`**, or **`/d/`**—depending strictly on the final **sound** (not the final letter) of the base verb. Only **`/ɪd/`** adds an extra syllable.
