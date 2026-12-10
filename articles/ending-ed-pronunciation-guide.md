@@ -1,5 +1,5 @@
 ---
-title: "Pronouncing -ed Endings in English"
+title: "1. Pronouncing -ed Endings in English"
 subtitle: "Mastering /ɪd/, /t/, and /d/ for Regular Past Tense and Past Participle Verbs"
 slug: "ending-ed-pronunciation-guide"
 author: "Robert Killen"
