@@ -12,7 +12,7 @@ author: "Robert Killen"
 # Purpose-Based Outlines: Matching Structure to Intent
 ### Practical Shapes for 1PO, 2PO, and 3PO Answers — Focused on Purpose and Shape
 
-> **The Core Idea:** Once you pick **1PO**, **2PO**, or **3PO** in the [Immediate Response Framework](/english-edge/articles/immediate-response-framework.html), choose an internal **shape** that matches your **purpose**. Keep the menu compact enough to recall on the spot—roughly two to five clean shapes per tier—and let the goal dictate the structure.
+> **The Core Idea:** Once you pick **1PO**, **2PO**, or **3PO** in the [Immediate Response Framework](/english-edge/articles/immediate-response-framework.html), choose an internal **shape** that matches your **purpose**. Keep the menu compact enough to recall on the spot—roughly two to five clean shapes per tier — and let the goal dictate the structure.
 
 A light menu beats an encyclopedic catalog. When you know *why* you are speaking—to teach a lesson, weigh a trade-off, orient a timeline, or break down an idea—the right outline shape gives your answer immediate momentum.
 
