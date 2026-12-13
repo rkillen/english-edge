@@ -24,9 +24,8 @@ Use a **1PO** when a single narrative or tightly focused lesson carries the poin
 
 | Shape | Purpose | Structure |
 | :--- | :--- | :--- |
-| **SCAR** | Business lessons, operational fixes, and practical takeaways | **Situation → Cause → Action → Result** *(plus takeaway)* |
-| **Five-Stage Arc** | Full anecdotes, personal or client stories, and entertainment | **Introduction → Interruption → Struggle → Climax → Resolution** |
-| **Quick Pivot** *(Short-Form 1PO)* | Fast, low-drama moments where you just need a crisp before-and-after shift | **Set-Up → Turning Point → Takeaway** |
+| **SCAR** | Business lessons, operational fixes, and practical takeaways | **Situation → Challenge → Action → Result** *(plus takeaway)* |
+| **Five-Stage Arc** | Full anecdotes, personal or client stories, and entertainment | **Exposition → Inciting Incident → Rising Struggle → Climax → Resolution** |
 
 *(For deeper story mechanics, see [The Five Stages of a Story](/english-edge/articles/the-five-stages-of-a-story.html) and [Next-Level Narrative Arcs for Business](/english-edge/articles/next-level-narrative-arcs-for-business.html). Microstories work best as a separate craft topic rather than a core pre-outlining rule.)*
 
@@ -51,7 +50,7 @@ Use a **3PO** as your clean default when you need three distinct beats without f
 
 | Shape | Purpose | Structure |
 | :--- | :--- | :--- |
-| **The Whats** | Defining a topic, scoping an initiative, or explaining a concept | **What It Is → What It Does / Involves → What Matters Most** |
+| **The Whats** | Defining a topic, scoping an initiative, or explaining a concept | **What? → So what? → Now what?** |
 | **Past–Present–Future *(PPF)*** | Giving status updates, career summaries, or strategic trajectories | **Past → Present → Future** |
 | **Problem → Insight → Outcome** | Explaining how a fresh realization unlocked a better result | **Problem → Insight → Outcome** |
 | **Goal → Obstacle → Solution** | Showing how a target stayed on track despite friction | **Goal → Obstacle → Solution** |
@@ -62,14 +61,14 @@ Use a **3PO** as your clean default when you need three distinct beats without f
 ## How to Pick Fast
 
 1. **Name your purpose in five words or less** (*"show progress," "weigh trade-offs," "explain the concept"*).
-2. **Match that purpose to one shape** from your active **1PO**, **2PO**, or **3PO** tier.
-3. **Keep each beat brief** so the whole shape stays easy to follow.
+2. **Match that purpose to one shape** - a story (**1PO**) or comparison (**2PO**) will be immediately apparent. If they aren't, choose **3PO**.
+3. **Keep each point to a simple concept** in your head. The details will come in the telling.
 
 ---
 
 ## Coach's Takeaway
 
-> **Key Takeaway:** You do not need twenty outline templates—just a small set of reliable shapes matched to clear purposes. When your structure fits your intent, clarity takes less effort for both you and your listener.
+> **Key Takeaway:** You do not need twenty outline templates — just a small set of reliable shapes matched to clear purposes. When your structure fits your intent, speaking takes less effort.
 
 ---
 *© 2026 English Edge | Robert Killen*
